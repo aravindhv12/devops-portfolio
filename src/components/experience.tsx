@@ -10,12 +10,13 @@ const experiences = [
     company: "IQVIA",
     logo: "https://static.cdnlogo.com/logos/i/64/iqvia.svg",
     period: "2023 - Present",
-    description: "Leading automated CI/CD pipeline deployments and managing complex cloud infrastructures on AWS and Kubernetes. Focused on cost optimization and scaling.",
+    description: "Leading automated CI/CD pipelines, managing AWS cloud infrastructure, and building Generative AI solutions including AI Agents and LLM evaluation frameworks to accelerate software delivery.",
     achievements: [
-      "Managed 75+ GitLab repositories and automated Docker image builds",
-      "Delivered builds to QA/dev teams through automated CI/CD pipelines",
-      "Served as Lead Engineer for AWS cost optimization",
-      "Authored YAML, JSON, and Terraform configurations for infrastructure automation"
+      "Managed 75+ GitLab repositories, AWS CodeArtifact, and automated Docker image deployments to AWS ECR via Kubernetes",
+      "Led production releases, hotfix deployments, and client delivery activities with minimal downtime",
+      "Served as Lead Engineer for AWS cost optimization and infrastructure automation using Terraform, Python & Shell Scripting",
+      "Developing Generative AI and AI Agents to automate and accelerate software development workflows",
+      "Designed and built a Judge Agent for LLM Evaluation, detecting hallucinations and validating AI-generated responses, improving the reliability and quality of enterprise AI agents across the organization"
     ]
   },
   {
@@ -23,12 +24,11 @@ const experiences = [
     company: "Nokia Networks and Solutions",
     logo: "https://www.logo.wine/a/logo/Nokia/Nokia-Logo.wine.svg",
     period: "2022 - 2023",
-    description: "Managed and deployed Cloud-Native Functions (CNFs) and Virtualized Network Functions (VNFs) for telecom-grade 4G/5G environments.",
+    description: "Managed and deployed Cloud-Native Functions (CNFs) and Virtualized Network Functions (VNFs) for telecom-grade 4G/5G environments, including HLR and HSS setups on Ubuntu VMs.",
     achievements: [
-      "Delivered stable and optimized network builds across environments",
-      "Performed packet analysis and security validation using Wireshark and Nmap",
-      "Drove lifecycle management, build integration, and cross-team collaboration",
-      "Improved network performance, reliability, and scalability"
+      "Delivered stable and optimized network builds across environments while integrating CI/CD and cloud deployment workflows",
+      "Performed packet analysis, traffic inspection, and security validation using Wireshark and Nmap",
+      "Drove lifecycle management, build integration, and cross-team collaboration to improve network performance, reliability, and scalability"
     ]
   }
 ];

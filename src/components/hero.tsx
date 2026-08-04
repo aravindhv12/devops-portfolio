@@ -65,7 +65,7 @@ export function Hero() {
           >
             I specialize in automating cloud-native infrastructures and optimizing CI/CD pipelines, 
             leveraging <span className="text-foreground font-semibold">Python</span>, 
-            <span className="text-foreground font-semibold"> Terraform</span>, and <span className="text-foreground font-semibold">AWS CC</span> to deliver scalable and secure digital solutions.
+            <span className="text-foreground font-semibold"> Terraform</span>, and <span className="text-foreground font-semibold">AWS</span> — while building <span className="text-foreground font-semibold">Gen AI Agents</span> and LLM evaluation frameworks for enterprise-grade solutions.
           </motion.p>
 
           <motion.div

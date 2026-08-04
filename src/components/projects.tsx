@@ -6,6 +6,14 @@ import Image from "next/image";
 
 const projects = [
   {
+    title: "Judge Agent for LLM Evaluation",
+    description: "Designed and built an AI Judge Agent that detects hallucinations and validates AI-generated responses, improving the reliability and quality of enterprise AI agents across the organization.",
+    tech: ["Gen AI", "LLM", "Python", "AI Agents"],
+    github: "https://github.com/aravindhv12",
+    live: "#",
+    image: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&q=80&w=2070"
+  },
+  {
     title: "AWS Cost Optimization Engine",
     description: "Architected a system to track and analyze monthly revenue and resource usage, significantly reducing operational overhead and improving system efficiency.",
     tech: ["AWS", "Python", "CloudWatch", "Lambda"],

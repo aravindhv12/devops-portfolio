@@ -19,6 +19,8 @@ const skills = [
   { name: "Kubernetes", icon: Zap, category: "DevOps" },
   { name: "Docker", icon: Settings, category: "DevOps" },
   { name: "CI/CD", icon: Settings, category: "Automation" },
+  { name: "Gen AI / Agents", icon: Zap, category: "AI" },
+  { name: "MCP", icon: Monitor, category: "AI" },
   { name: "Snowflake", icon: Database, category: "Data" },
   { name: "MySQL", icon: Database, category: "Data" },
   { name: "GitLab", icon: Terminal, category: "Tools" },
@@ -59,7 +61,7 @@ export function Skills() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-6"
+          className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6"
         >
           {skills.map((skill) => (
             <motion.div

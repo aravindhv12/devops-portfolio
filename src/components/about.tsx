@@ -18,19 +18,20 @@ export function About() {
             </h2>
             <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
               <p>
-                I am a proactive and results-driven DevOps Engineer with over 3 years of experience
-                in designing, automating, and optimizing cloud-native infrastructures and CI/CD pipelines.
+                Proactive DevOps Engineer with 3+ years of experience in AWS, Kubernetes,
+                Docker, GitLab CI/CD, Terraform, and cloud-native infrastructure.
               </p>
               <p>
-                My expertise lies in managing large-scale deployments, with a proven track record
-                of handling 75+ GitLab repositories and administering complex AWS services.
-                I specialize in developing scalable, secure, and cost-efficient architectures
-                using Terraform and Python.
+                Experienced in designing scalable automation solutions, managing 75+ GitLab repositories,
+                optimizing AWS environments, and building reliable deployment pipelines using
+                Python and Shell Scripting.
               </p>
               <p>
-                I am passionate about driving innovation and operational excellence,
-                leveraging automation to streamline development workflows and enhance
-                delivery efficiency in fast-paced cloud ecosystems.
+                Currently developing <span className="text-foreground font-semibold">Generative AI solutions</span> by
+                building AI Agents and LLM evaluation frameworks, including a <span className="text-foreground font-semibold">Judge Agent</span> for
+                hallucination detection and AI response validation. Passionate about delivering secure,
+                scalable, and high-performance cloud and AI solutions that improve engineering productivity
+                and operational excellence.
               </p>
             </div>
           </motion.div>
